@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Fiche source",
+  "version": "1.0.0",
+  "description": "Affiche le titre et le domaine de l'onglet actif.",
+  "permissions": ["activeTab"],
+  "action": {
+    "default_title": "Fiche source",
+    "default_popup": "popup.html"
+  }
+}
